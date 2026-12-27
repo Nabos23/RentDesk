@@ -18,8 +18,6 @@ from app.core.database import close_client, init_db
 from app.core.logging import get_logger, setup_logging
 from app.webhook.routes import router as webhook_router
 
-import utils.transport
-import utils.session
 setup_logging()
 logger = get_logger("app.main")
 
